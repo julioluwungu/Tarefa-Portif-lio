@@ -1,0 +1,166 @@
+:root {
+    --bg: #ffffff;
+    --text: #1a1a1a;
+    --primary: #1e3a8a;
+    --secondary: #3b82f6;
+    --terciary: rgb(204, 218, 255);
+    --card: #f5f7fa;
+}
+
+.dark {
+    --bg: #000000;
+    --text: #ffffff;
+    --primary: #f97316;
+    --secondary: #fb923c;
+    --terciary:rgb(255, 196, 154);
+    --card: #111111;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    transition: all 1s;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    transition: 0.3s;
+}
+
+header {
+    padding: 20px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--primary);
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.450);
+}
+
+header h1 {
+    color: var(--bg);
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: var(--bg);
+    font-weight: bold;
+    display: inline-block;
+    margin: 2px 2px;
+    padding: 5px;
+}
+
+nav a:hover {
+    background-color: var(--terciary);
+    color: var(--primary);
+    border-radius: 5px;
+}
+
+.mudar-btn {
+    padding: 8px 15px;
+    background: var(--bg);
+    border: none;
+    font-weight: bold;
+    color: var(--primary);
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.mudar-btn:hover {
+    color: var(--bg);
+    background-color: var(--secondary);
+    transition: all 1s;
+}
+
+.apresentacao {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.apresentacao h2 {
+    font-size: 2.5rem;
+    color: var(--primary);
+}
+
+.apresentacao p {
+    margin-top: 15px;
+    font-size: 1.1rem;
+}
+
+.apresentacao #perfil {
+    display: block;
+    width: 200px;
+    border-radius: 10px;
+    border: 2px solid var(--primary);
+    margin: auto;
+    margin-bottom: 20px;
+}
+
+.section {
+    padding: 60px 10%;
+}
+
+.section h3 {
+    color: var(--primary);
+    margin: 20px 0px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: var(--card);
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card a {
+    display: block;
+    text-decoration: none;
+    color: var(--primary);
+    font-weight: bold;
+    margin: 10px 0px 0px 0px;
+}
+
+.card a:hover {
+    color: var(--secondary);
+    text-decoration: underline;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+div.card img {
+    display: block;
+    margin-bottom: 10px;
+    width: 100%;
+    border-radius: 10px;
+}
+
+section#contactar a {
+    text-decoration: none;
+    color: var(--primary);
+    font-weight: bold;
+}
+
+section#contactar a:hover {
+    color: var(--secondary);
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    color: var(--bg);
+    box-shadow: 0px -2px -5px black;
+    padding: 20px;
+    background: var(--primary);
+    margin-top: 40px;
+}
